@@ -1,5 +1,7 @@
 # Birthdays Widget
 
+This extension is abandoned and will not be updated for Flarum 2.x. Use [Birthdays](https://github.com/datlechin/flarum-birthdays) instead.
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) [![Latest Stable Version](https://img.shields.io/packagist/v/datlechin/flarum-birthdays-widget.svg)](https://packagist.org/packages/datlechin/flarum-birthdays-widget) [![Total Downloads](https://img.shields.io/packagist/dt/datlechin/flarum-birthdays-widget.svg)](https://packagist.org/packages/datlechin/flarum-birthdays-widget)
 
 A [Flarum](http://flarum.org) extension. Today's birthdays Widget.
